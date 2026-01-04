@@ -1,0 +1,23 @@
+# ===== Maven =====
+target/
+dependency-reduced-pom.xml
+
+# ===== IDEs =====
+.idea/
+*.iml
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+
+# ===== Outputs / Generated =====
+my_out/
+out.json
+out*.json
+example*.json
+examples/
+huge_*.json
+gen.py
+
+# ===== Logs =====
+*.log
